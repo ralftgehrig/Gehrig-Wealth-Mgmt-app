@@ -118,7 +118,7 @@ export default function DashboardPage() {
       {history.length > 1 && (
         <div className="card">
           <p className="card-title">Net worth growth</p>
-          <NetWorthGrowth history={history} />
+          <NetWorthGrowth history={history} accounts={rawAccounts} />
         </div>
       )}
 
